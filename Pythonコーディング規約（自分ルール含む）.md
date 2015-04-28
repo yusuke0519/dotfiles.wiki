@@ -50,3 +50,5 @@ def do_something(user_obj):
 2. インナーメソッドを使うかどうかの判断
 
 
+## 参考
+[url](http://south37.hatenablog.com/entry/2014/02/06/Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3_~_%E3%81%9D%E3%81%AE2): 非常に良い
